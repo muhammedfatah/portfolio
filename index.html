@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfolio</title>
+<meta name="theme-color" content="#111c36">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700&family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#home" class="brand"><span class="av" id="av"></span><span id="nm"></span></a>
+  <a href="#home" data-s="home" class="on"></a>
+  <a href="#work" data-s="work"></a>
+  <a href="#about" data-s="about"></a>
+  <a href="#contact" data-s="contact"></a>
+  <button id="lang" hidden aria-label="Language" title="Language"></button>
+  <button id="share" aria-label="Share"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home">
+  <div class="wrap">
+    <span class="kick"><i></i><span id="kicker"></span></span>
+    <h1 class="px" id="htitle"><span class="pt"></span><canvas></canvas></h1>
+    <p class="lead" id="hsub"></p>
+    <div class="ctas"><a class="btn fill" href="#work" id="cta1"></a><a class="btn line" href="#contact" id="cta2"></a></div>
+  </div>
+
+  <!-- Every object below is a slot: swap the inline <svg> for an <img src="..."> to use your own cut-out PNG/WebP -->
+  <div id="collage">
+    <div class="it stk drop ico m-i1" style="left:33.7%;top:59%;width:5.6%;--r:-8deg"><b></b></div>
+    <div class="it stk drop ico m-i2" style="left:36.7%;top:36%;width:5.6%;--r:6deg"><b></b></div>
+    <div class="it stk drop ico m-i3" style="left:45.9%;top:23%;width:5.4%;--r:9deg"><b></b></div>
+    <div class="it stk drop ico m-i4" style="left:49%;top:69%;width:5.4%;--r:-5deg"><b></b></div>
+    <div class="it stk drop ico m-i5" style="left:70.4%;top:28.5%;width:5.4%;--r:-10deg"><b></b></div>
+
+    <!-- hat -->
+    <div class="it stk drop m-fez" style="left:3%;top:10%;width:11.5%;--r:-12deg">
+      <svg viewBox="0 0 120 100"><defs><linearGradient id="fz" x1="0" x2="1"><stop offset="0" stop-color="#8a1d1a"/><stop offset=".42" stop-color="#cc4a40"/><stop offset="1" stop-color="#761513"/></linearGradient></defs>
+        <path d="M28 20Q60 8 92 20L104 82Q60 98 16 82Z" fill="url(#fz)"/><ellipse cx="60" cy="20" rx="32" ry="8" fill="#b63a33"/><ellipse cx="60" cy="20" rx="4" ry="1.6" fill="#1b1b1b"/>
+        <path d="M60 20Q96 14 109 46" stroke="#16130f" stroke-width="2.4" fill="none"/><path d="M109 46l-5 28M109 46l0 30M109 46l5 27" stroke="#16130f" stroke-width="2.6" stroke-linecap="round"/></svg>
+    </div>
+
+    <!-- desk -->
+    <div class="desk drop" id="desk">
+      <div class="page"></div>
+      <div class="map">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="#6b5a43" stroke-width=".35" vector-effect="non-scaling-stroke">
+          <rect x="4" y="5" width="92" height="90" stroke-width=".5"/>
+          <path d="M4 34c8-2 12 3 19 1s9-9 17-8 8 6 14 6 9-7 16-6 9 6 14 5 8-4 12-3"/>
+          <path d="M22 35c1 8-3 12 0 19s8 8 9 15-2 13 1 20"/>
+          <path d="M40 27c3 6 8 7 9 14s-4 10-2 16 9 7 12 13 1 13 5 19"/>
+          <path d="M54 33c5 4 11 3 15 8s2 11 7 14 11 1 15 6"/>
+          <path d="M31 69c7-3 12 1 18-2s7-9 14-9 9 6 16 5 10-6 17-5"/>
+          <path d="M70 27c-2 6 3 9 2 15M84 30c-3 7 1 12-1 18M12 36c3 7-1 13 2 20s-2 12 0 19" opacity=".6"/>
+          <path d="M4 58c5 1 7-3 12-2M76 55c4 5 9 4 12 9s1 9 4 13" opacity=".6"/>
+        </svg>
+      </div>
+      <svg id="strings" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+      <div class="film"></div>
+      <!-- coffee cup -->
+      <div class="cup">
+        <svg viewBox="0 0 200 200"><defs>
+          <radialGradient id="sc" cx="38%" cy="32%"><stop offset="0" stop-color="#fffdf8"/><stop offset=".75" stop-color="#ece5d8"/><stop offset="1" stop-color="#cfc6b4"/></radialGradient>
+          <radialGradient id="cf" cx="45%" cy="40%"><stop offset="0" stop-color="#2a1a10"/><stop offset="1" stop-color="#0c0705"/></radialGradient></defs>
+          <circle cx="100" cy="100" r="97" fill="url(#sc)"/><circle cx="100" cy="100" r="80" fill="none" stroke="#c9bfab" stroke-width="1.5"/>
+          <rect x="150" y="88" width="42" height="24" rx="11" fill="#f6f1e7" stroke="#cfc6b4"/>
+          <circle cx="100" cy="100" r="66" fill="#f8f4ec" stroke="#d6cdbb" stroke-width="2"/>
+          <circle cx="100" cy="100" r="55" fill="url(#cf)"/>
+          <g class="liq" fill="none" stroke="#7a5230" stroke-linecap="round" opacity=".55"><path d="M100 62a38 38 0 0 1 36 28" stroke-width="5"/><path d="M72 124a34 34 0 0 1-4-38" stroke-width="3.5"/><path d="M118 132a34 34 0 0 1-30 4" stroke-width="2.5"/></g>
+          <ellipse cx="80" cy="76" rx="16" ry="9" fill="#fff" opacity=".12" transform="rotate(-30 80 76)"/></svg>
+        <svg class="steam" viewBox="0 0 100 120" aria-hidden="true"><path d="M38 110c-8-14 8-22 0-36s8-22 0-36"/><path d="M52 112c-8-16 9-24 0-40s9-24 0-40"/><path d="M66 110c-8-14 8-22 0-36s8-22 0-36"/></svg>
+      </div>
+      <!-- magnifier: the glass shows your name in tiny pixels -->
+      <div class="lens"><div class="px ink" id="lenspx"><span class="pt"></span><canvas></canvas></div></div>
+      <div class="mag"><svg viewBox="0 0 200 200"><defs><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8c9a6"/><stop offset=".5" stop-color="#8d7b57"/><stop offset="1" stop-color="#5c4d33"/></linearGradient></defs>
+        <path d="M112 112l68 68" stroke="#3a2a1c" stroke-width="15" stroke-linecap="round"/><path d="M108 108l14 14" stroke="#8d7b57" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="70" cy="70" r="56" fill="none" stroke="url(#br)" stroke-width="9"/><circle cx="70" cy="70" r="51" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+        <path d="M34 58a40 40 0 0 1 26-24" stroke="#fff" stroke-opacity=".6" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+    </div>
+
+    <!-- colour wheel -->
+    <div class="it stk drop m-wheel" style="left:86%;top:8%;width:8.5%;--r:14deg"><div class="wheel"></div></div>
+
+    <!-- client counter -->
+    <div class="it widget counter drop" style="left:1%;top:56%;--r:-3deg"><div class="bar"><span>◀◀</span><span>✕</span></div><div class="digits" id="digits"></div><small id="hcount"></small></div>
+
+    <!-- radio = music button -->
+    <div class="it drop" id="music" style="left:84%;top:46%;--r:-5deg" role="button" tabindex="0">
+      <div class="rad">
+        <svg viewBox="0 0 200 150"><defs><linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd9ad"/><stop offset="1" stop-color="#c9ad76"/></linearGradient></defs>
+          <rect x="4" y="10" width="192" height="134" rx="12" fill="url(#rd)" stroke="#8a6f3f" stroke-width="2"/>
+          <rect x="18" y="22" width="164" height="22" rx="4" fill="#3b2f1d"/><path d="M26 33h148" stroke="#e9d9ad" stroke-width="1" stroke-dasharray="2 6"/><rect x="60" y="24" width="2.5" height="18" fill="#c0392b"/>
+          <rect x="18" y="54" width="110" height="78" rx="8" fill="#b89862" stroke="#8a6f3f"/>
+          <g stroke="#6f5730" stroke-width="2.4" stroke-linecap="round"><path d="M30 66h86M30 76h86M30 86h86M30 96h86M30 106h86M30 116h86"/></g>
+          <circle cx="160" cy="76" r="16" fill="#3b2f1d"/><circle cx="160" cy="76" r="9" fill="#8a6f3f"/><circle cx="160" cy="116" r="10" fill="#3b2f1d"/><path d="M160 60v10" stroke="#e9d9ad" stroke-width="2"/></svg>
+        <i class="glow"></i><b class="nt">♪</b><b class="nt">♫</b><b class="nt">♪</b><b class="nt">♬</b>
+      </div>
+      <span><i id="mi">▶</i><em id="hmusic" style="font-style:normal"></em></span>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" id="band1"><div></div></div>
+
+<!-- ============ WORK ============ -->
+<section id="work" class="sec">
+  <div class="wrap">
+    <h2 class="px sm" id="wtitle"><span class="pt"></span><canvas></canvas></h2>
+    <p class="lead" id="wsub"></p>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT + CONTACT (paper panel) ============ -->
+<div class="panel" id="about">
+  <div class="ab">
+    <div class="arch rv">
+      <svg class="doodle" style="top:14%;right:16%" width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="#14213d" stroke-width="1.6"><circle cx="27" cy="27" r="9"/><path d="M27 6v8M27 40v8M6 27h8M40 27h8M12 12l6 6M36 36l6 6M42 12l-6 6M18 36l-6 6"/></svg>
+      <svg class="doodle" style="top:22%;left:18%" width="30" height="30" viewBox="0 0 30 30" fill="#14213d"><path d="M15 0l3 12 12 3-12 3-3 12-3-12L0 15l12-3z"/></svg>
+      <!-- sketchbook -->
+      <div class="sl" style="width:62%;bottom:22%;left:19%;transform:rotate(-6deg)"><svg viewBox="0 0 240 170">
+        <rect x="2" y="6" width="236" height="160" rx="6" fill="#1b2a4c"/><rect x="10" y="2" width="108" height="156" rx="3" fill="#f3eee3"/><rect x="122" y="2" width="108" height="156" rx="3" fill="#ece6d9"/><path d="M120 2v156" stroke="#b9ae98" stroke-width="2"/>
+        <g fill="none" stroke="#8b8577" stroke-width="2.2" stroke-linejoin="round"><path d="M34 52l14-24 14 24z"/><circle cx="86" cy="42" r="13"/><path d="M30 100l14-10 14 10v18H30z"/><path d="M76 92h24v24H76zM76 92l24 24"/><path d="M146 30l12 8v14l-12 8-12-8V38z"/><circle cx="196" cy="44" r="14"/><circle cx="196" cy="44" r="6"/><path d="M140 96l22 30h-44z"/><path d="M186 96q22 12 0 30q-22-18 0-30z"/></g></svg></div>
+      <!-- loupe -->
+      <div class="sl" style="width:16%;bottom:16%;left:12%;transform:rotate(30deg)"><svg viewBox="0 0 80 150"><path d="M40 74v66" stroke="#4a3321" stroke-width="12" stroke-linecap="round"/><circle cx="40" cy="40" r="34" fill="rgba(255,255,255,.35)" stroke="#a88e5a" stroke-width="7"/></svg></div>
+      <!-- camera -->
+      <div class="sl" style="width:42%;bottom:6%;right:10%;transform:rotate(5deg)"><svg viewBox="0 0 200 130">
+        <rect x="60" y="4" width="50" height="20" rx="4" fill="#9a9488"/><rect x="140" y="10" width="26" height="14" rx="3" fill="#c9c3b6"/>
+        <rect x="4" y="20" width="192" height="106" rx="10" fill="#2d446f"/><rect x="4" y="20" width="192" height="24" rx="10" fill="#c9c3b6"/><rect x="4" y="34" width="192" height="12" fill="#c9c3b6"/>
+        <circle cx="100" cy="84" r="38" fill="#b8b2a5"/><circle cx="100" cy="84" r="29" fill="#1a1f2c"/><circle cx="100" cy="84" r="17" fill="#33405c"/><circle cx="92" cy="76" r="5" fill="#fff" opacity=".5"/><circle cx="30" cy="32" r="6" fill="#8d877b"/></svg></div>
+      <!-- instant camera -->
+      <div class="sl" style="width:26%;bottom:44%;right:8%;transform:rotate(10deg)"><svg viewBox="0 0 120 130">
+        <rect x="6" y="6" width="108" height="118" rx="20" fill="#2a4270"/><rect x="66" y="12" width="34" height="18" rx="5" fill="#16233f"/><circle cx="30" cy="22" r="7" fill="#dfe5ef"/>
+        <circle cx="60" cy="76" r="32" fill="#1c2c4f"/><circle cx="60" cy="76" r="22" fill="#0e1424"/><circle cx="60" cy="76" r="11" fill="#33405c"/><circle cx="54" cy="70" r="4" fill="#fff" opacity=".5"/></svg></div>
+    </div>
+
+    <div class="rv">
+      <h2 class="px sm ink" id="atitle"><span class="pt"></span><canvas></canvas></h2>
+      <div id="aps"></div>
+      <div class="stats" id="stats"></div>
+      <div class="h4" id="svct"></div>
+      <div class="chips" id="chips"></div>
+      <div class="h4 xph" id="jt"></div>
+      <ul class="xp" id="tl"></ul>
+      <div class="edu" id="edu"></div>
+    </div>
+  </div>
+
+  <div class="ct" id="contact">
+    <!-- telephone -->
+    <div class="side hide-m" style="width:20%;top:70px;right:-2%;transform:rotate(-10deg)"><svg viewBox="0 0 220 190">
+      <path d="M30 70Q110 40 190 70L206 168Q110 188 14 168Z" fill="#22365f"/><path d="M30 70Q110 40 190 70l3 16Q110 58 27 86z" fill="#2d446f"/>
+      <rect x="10" y="22" width="200" height="34" rx="17" fill="#1a2b4d"/><rect x="2" y="16" width="52" height="50" rx="20" fill="#22365f"/><rect x="166" y="16" width="52" height="50" rx="20" fill="#22365f"/>
+      <circle cx="110" cy="122" r="40" fill="#c9a35a"/><circle cx="110" cy="122" r="30" fill="#e6d3a3"/><circle cx="110" cy="122" r="12" fill="#a88443"/>
+      <g fill="#22365f"><circle cx="110" cy="98" r="4.5"/><circle cx="131" cy="110" r="4.5"/><circle cx="131" cy="134" r="4.5"/><circle cx="110" cy="146" r="4.5"/><circle cx="89" cy="134" r="4.5"/><circle cx="89" cy="110" r="4.5"/></g>
+      <path d="M16 60q-14 20 0 34t0 30 6 34" fill="none" stroke="#1a2b4d" stroke-width="5" stroke-linecap="round"/></svg></div>
+    <!-- envelope -->
+    <div class="side hide-m" style="width:17%;top:110px;left:0;transform:rotate(12deg)"><svg viewBox="0 0 200 140">
+      <rect x="3" y="3" width="194" height="134" rx="4" fill="#f0ece4" stroke="#d2cabb" stroke-width="2"/><path d="M3 5l97 74 97-74" fill="none" stroke="#cfc6b6" stroke-width="2"/><path d="M3 135l72-66M197 135l-72-66" fill="none" stroke="#ddd5c6" stroke-width="1.5"/>
+      <circle cx="100" cy="82" r="17" fill="#7c1f1c"/><circle cx="100" cy="82" r="10" fill="none" stroke="#a8433c" stroke-width="2"/></svg></div>
+    <!-- compass -->
+    <div class="side hide-m" style="width:7%;top:40px;left:17%;transform:rotate(-8deg)"><svg viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="47" fill="#a88443"/><circle cx="50" cy="50" r="39" fill="#e9dcb8"/><circle cx="50" cy="50" r="39" fill="none" stroke="#6f5730" stroke-width="1.5" stroke-dasharray="1 5"/>
+      <path d="M50 16l7 34-7 6-7-6z" fill="#b8322f"/><path d="M50 84l-7-34 7-6 7 6z" fill="#14213d"/><circle cx="50" cy="50" r="4" fill="#6f5730"/></svg></div>
+
+    <h2 class="px sm ink rv" id="ctitle"><span class="pt"></span><canvas></canvas></h2>
+    <p class="rv" id="cp"></p>
+    <div class="links rv" id="links"></div>
+    <div class="band alt" aria-hidden="true" id="band2"><div></div></div>
+  </div>
+</div>
+</main>
+<footer id="foot"></footer>
+
+<!-- ============ PROJECT VIEWER ============ -->
+<div id="dos" aria-hidden="true" role="dialog" aria-modal="true">
+  <div id="dbg" aria-hidden="true"></div>
+  <div class="box"><button id="dx" aria-label="Close">✕</button>
+    <div id="dinfo"></div>
+    <div id="gal"><div id="strip"></div><div id="gbar"><i></i></div><div id="gpaused" aria-hidden="true"></div>
+      <div id="gctl"><button id="gp" aria-label="Previous">←</button><span class="gmid"><span id="gcount"></span><button id="gplay">❚❚</button></span><button id="gn" aria-label="Next">→</button></div>
+      <div id="thumbs"></div></div>
+  </div>
+</div>
+<audio id="music-a" loop preload="none"></audio>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
